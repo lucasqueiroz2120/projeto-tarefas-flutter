@@ -4,4 +4,4 @@ Octavio Santos Junqueira - 840755
 
 
 Link do repositório do projeto no GitHub:
-- COLOCAR AQUI
+https://github.com/lucasqueiroz2120/projeto-tarefas-flutter.git
